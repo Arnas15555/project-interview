@@ -1,0 +1,6 @@
+{
+  "name": "project-interview",
+  "version": "1.0.0",
+  "description": "When a project has no CLAUDE.md (or an empty one), Claude offers a short interview about your goals and writes a specific CLAUDE.md you approve before it's saved.",
+  "license": "MIT"
+}

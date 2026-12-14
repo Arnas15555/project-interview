@@ -1,0 +1,11 @@
+{
+  "name": "project-interview",
+  "owner": { "name": "Arnas15555" },
+  "plugins": [
+    {
+      "name": "project-interview",
+      "source": "./",
+      "description": "When a project has no CLAUDE.md (or an empty one), Claude offers a short interview about your goals and writes a specific CLAUDE.md you approve before it's saved."
+    }
+  ]
+}
